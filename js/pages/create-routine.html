@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Criar rotina | GymLog</title>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="identidade-sistema">
+        <p id="titulo-sistema">GymLog</p>
+        <p id="descricao-sistema">Diário de treinos</p>
+      </div>
+      <p>MENU</p>
+      <nav class="menu-principal">
+        <ul>
+          <li><a href="dashboard.html">Início</a></li>
+          <li><a href="exercises.html">Exercícios</a></li>
+          <li>
+            <a href="routines.html" class="ativo">Rotinas</a>
+          </li>
+          <li><a href="history.html">Histórico</a></li>
+          <li><a href="progress.html">Evolução</a></li>
+        </ul>
+      </nav>
+      <div class="perfil-usuario">
+        <p><strong>Pedro Lima</strong></p>
+        <button type="button" class="btn btn-sair">Sair</button>
+      </div>
+    </aside>
+    <main>
+      <header class="cabecalho">
+        <p class="descricao-sistema-cabecalho">DIÁRIO DE TREINOS</p>
+        <p class="saudacao-usuario">Olá, Pedro</p>
+      </header>
+      <section class="planejamento-rotinas">
+        <a href="routines.html" class="link-voltar">Minhas rotinas</a>
+        <p>PLANEJAMENTO</p>
+        <h1>Criar rotina</h1>
+        <p>Defina os exercícios, as séries e as repetições planejadas.</p>
+
+        <form class="formulario-cadastro-rotina">
+          <label for="nome-rotina">Nome da rotina</label>
+          <input
+            type="text"
+            name="nome-rotina"
+            id="nome-rotina"
+            maxlength="100"
+            placeholder="Treino A · Peito e costas"
+            required
+          />
+
+          <label for="descricao-rotina">Descrição (opcional)</label>
+          <textarea
+            name="descricao-rotina"
+            id="descricao-rotina"
+            maxlength="500"
+            rows="4"
+            placeholder="Treino focado em peito e costas."
+          ></textarea>
+
+          <section class="exercicios-rotina">
+            <h2>Exercícios</h2>
+            <div class="estado-vazio">
+              <p>Nenhum exercício selecionado</p>
+              <p>Escolha ao menos um exercício para a sua rotina.</p>
+              <button type="button" class="btn btn-acao btn-selecionar-exercicios">Selecionar exercícios</button>
+            </div>
+          </section>
+          <div class="formulario-acoes">
+            <a href="routines.html" class="btn btn-cancelar">Cancelar</a>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
