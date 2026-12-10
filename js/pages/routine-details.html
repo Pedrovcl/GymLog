@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detalhes da rotina | GymLog</title>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="identidade-sistema">
+        <p id="titulo-sistema">GymLog</p>
+        <p id="descricao-sistema">Diário de treinos</p>
+      </div>
+      <p>MENU</p>
+      <nav class="menu-principal">
+        <ul>
+          <li><a href="dashboard.html">Início</a></li>
+          <li><a href="exercises.html">Exercícios</a></li>
+          <li>
+            <a href="routines.html" class="ativo">Rotinas</a>
+          </li>
+          <li><a href="history.html">Histórico</a></li>
+          <li><a href="progress.html">Evolução</a></li>
+        </ul>
+      </nav>
+      <div class="perfil-usuario">
+        <p><strong>Pedro Lima</strong></p>
+        <button type="button" class="btn btn-sair">Sair</button>
+      </div>
+    </aside>
+    <main>
+      <header class="cabecalho">
+        <p class="descricao-sistema-cabecalho">DIÁRIO DE TREINOS</p>
+        <p class="saudacao-usuario">Olá, Pedro</p>
+      </header>
+      <section class="detalhes-rotina">
+        <a href="routines.html" class="link-voltar">Minhas rotinas</a>
+        <p>PLANEJAMENTO</p>
+        <h1 class="nome-rotina">Treino A · Peito e costas</h1>
+        <p class="descricao-rotina">Peito e costas no mesmo dia.</p>
+        <a href="workout.html" class="btn btn-acao btn-iniciar-treino"
+          >Iniciar treino</a
+        >
+      </section>
+      <section
+        class="lista-exercicios-rotina"
+        aria-label="Exercícios da rotina"
+      >
+        <div class="card card-exercicios-rotina">
+          <article class="exercicio-rotina">
+            <h2 class="nome-exercicio">Supino reto</h2>
+            <p class="info-exercicio">3 séries × 10 repetições</p>
+          </article>
+          <article class="exercicio-rotina">
+            <h2 class="nome-exercicio">Remada baixa</h2>
+            <p class="info-exercicio">3 séries × 12 repetições</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
