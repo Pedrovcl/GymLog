@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | GymLog</title>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="identidade-sistema">
+        <p id="titulo-sistema">GymLog</p>
+        <p id="descricao-sistema">Diário de treinos</p>
+      </div>
+      <p>MENU</p>
+      <nav class="menu-principal">
+        <ul>
+          <li>
+            <a href="dashboard.html" class="ativo" aria-current="page"
+              >Início</a
+            >
+          </li>
+          <li><a href="exercises.html">Exercícios</a></li>
+          <li><a href="routines.html">Rotinas</a></li>
+          <li><a href="history.html">Histórico</a></li>
+          <li><a href="progress.html">Evolução</a></li>
+        </ul>
+      </nav>
+      <div class="perfil-usuario">
+        <p><strong>Pedro Lima</strong></p>
+        <button type="button" class="btn btn-sair">Sair</button>
+      </div>
+    </aside>
+    <main>
+      <header class="cabecalho">
+        <p class="descricao-sistema-cabecalho">DIÁRIO DE TREINOS</p>
+        <p class="saudacao-usuario">Olá, Pedro</p>
+      </header>
+      <section class="visao-geral">
+        <p>VISÃO GERAL</p>
+        <h1>Painel</h1>
+        <p>Olá, Pedro. Veja seu diário de treinos.</p>
+        <a href="start-workout.html" class="btn btn-acao">Iniciar treino</a>
+      </section>
+      <section class="cards-indicadores" aria-label="Indicadores de treino">
+        <div class="indicador">
+          <p class="titulo-indicador">FREQUÊNCIA</p>
+          <p class="valor-indicador">3 treinos</p>
+          <p class="descricao-indicador">Nos últimos 7 dias</p>
+        </div>
+        <div class="indicador">
+          <p class="titulo-indicador">ÚLTIMO TREINO</p>
+          <p class="valor-indicador">11 jun</p>
+          <p class="descricao-indicador">Treino A · Peito e costas</p>
+        </div>
+      </section>
+      <div class="resumo-dashboard">
+        <section class="card card-rotinas">
+          <h2 id="titulo-rotinas">Minhas rotinas</h2>
+          <div class="rotina">
+            <p class="rotina-nome">Treino A · Peito e costas</p>
+            <p class="rotina-descricao">2 exercícios · 6 séries planejadas</p>
+          </div>
+          <a href="routines.html" class="btn btn-secundario">Ver rotinas</a>
+        </section>
+        <section class="card card-atividades-recentes">
+          <h2 id="titulo-atividades">Atividade recente</h2>
+          <div class="atividade">
+            <ul>
+              <li class="info-atividade">11 jun · Treino A</li>
+              <li class="info-atividade">9 jun · Treino livre</li>
+            </ul>
+          </div>
+          <a href="history.html" class="btn btn-secundario">Ver histórico</a>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
