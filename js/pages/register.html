@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro | GymLog</title>
+  </head>
+  <body>
+    <header id="cabecalho">
+      <h1 id="titulo-sistema">GymLog / Diário de treinos</h1>
+    </header>
+    <main id="conteudo-principal">
+      <div class="card-formulario">
+        <h2 class="titulo-formulario">Criar conta</h2>
+        <p>Crie sua conta para registrar seus treinos.</p>
+        <form method="post">
+          <label for="nome">Nome</label>
+          <input
+            type="text"
+            name="nome"
+            id="nome"
+            placeholder="Seu nome"
+            required
+            autocomplete="name"
+          />
+          <label for="email">E-mail</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="você@exemplo.com"
+            required
+            autocomplete="username"
+          />
+
+          <label for="senha">Senha</label>
+          <input
+            type="password"
+            name="senha"
+            id="senha"
+            placeholder="No mínimo 8 caracteres"
+            required
+            autocomplete="new-password"
+            minlength="8"
+          />
+          <label for="confirmacao-senha">Confirmar senha</label>
+          <input
+            type="password"
+            name="confirmacao-senha"
+            id="confirmacao-senha"
+            placeholder="Repita sua senha"
+            required
+            autocomplete="new-password"
+            minlength="8"
+          />
+
+          <button type="submit" class="btn btn-acao btn-criar-conta">Criar conta</button>
+          <a href="login.html" class="btn btn-login">Já tenho conta</a>
+        </form>
+        <footer>
+          <button type="button">Preencher dados de exemplo</button>
+        </footer>
+      </div>
+    </main>
+  </body>
+</html>
