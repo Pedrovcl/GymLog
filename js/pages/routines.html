@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rotinas | GymLog</title>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="identidade-sistema">
+        <p id="titulo-sistema">GymLog</p>
+        <p id="descricao-sistema">Diário de treinos</p>
+      </div>
+      <p>MENU</p>
+      <nav class="menu-principal">
+        <ul>
+          <li><a href="dashboard.html">Início</a></li>
+          <li><a href="exercises.html">Exercícios</a></li>
+          <li>
+            <a href="routines.html" class="ativo" aria-current="page"
+              >Rotinas</a
+            >
+          </li>
+          <li><a href="history.html">Histórico</a></li>
+          <li><a href="progress.html">Evolução</a></li>
+        </ul>
+      </nav>
+      <div class="perfil-usuario">
+        <p><strong>Pedro Lima</strong></p>
+        <button type="button" class="btn btn-sair">Sair</button>
+      </div>
+    </aside>
+    <main>
+      <header class="cabecalho">
+        <p class="descricao-sistema-cabecalho">DIÁRIO DE TREINOS</p>
+        <p class="saudacao-usuario">Olá, Pedro</p>
+      </header>
+      <section class="apresentacao-rotinas">
+        <p>PLANEJAMENTO</p>
+        <h1>Minhas rotinas</h1>
+        <p>Monte e consulte seus treinos planejados.</p>
+        <a href="create-routine.html" class="btn btn-acao btn-criar-rotina"
+          >Criar rotina</a
+        >
+      </section>
+      <section class="lista-rotinas" aria-label="Lista de rotinas">
+        <article class="card card-rotina">
+          <h2 class="nome-rotina">Treino A · Peito e costas</h2>
+          <p class="info-rotina">2 exercícios · 6 séries planejadas</p>
+          <div class="rotina-acoes">
+            <a href="routine-details.html" class="btn btn-ver-rotina"
+              >Ver rotina</a
+            >
+            <a href="edit-routine.html" class="btn btn-editar">Editar</a>
+            <button type="button" class="btn btn-excluir">Excluir</button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
