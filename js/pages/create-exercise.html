@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro de exercícios | GymLog</title>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="identidade-sistema">
+        <p id="titulo-sistema">GymLog</p>
+        <p id="descricao-sistema">Diário de treinos</p>
+      </div>
+      <p>MENU</p>
+      <nav class="menu-principal">
+        <ul>
+          <li><a href="dashboard.html">Início</a></li>
+          <li>
+            <a href="exercises.html" class="ativo">Exercícios</a>
+          </li>
+          <li><a href="routines.html">Rotinas</a></li>
+          <li><a href="history.html">Histórico</a></li>
+          <li><a href="progress.html">Evolução</a></li>
+        </ul>
+      </nav>
+      <div class="perfil-usuario">
+        <p><strong>Pedro Lima</strong></p>
+        <button type="button" class="btn btn-sair">Sair</button>
+      </div>
+    </aside>
+    <main>
+      <header class="cabecalho">
+        <p class="descricao-sistema-cabecalho">DIÁRIO DE TREINOS</p>
+        <p class="saudacao-usuario">Olá, Pedro</p>
+      </header>
+      <section class="biblioteca-cadastro">
+        <a href="exercises.html" class="link-voltar">Exercícios</a>
+        <p>BIBLIOTECA</p>
+        <h1>Cadastrar exercício</h1>
+        <p>Organize os exercícios que você usa nos treinos.</p>
+        <article class="card-formulario">
+          <form class="formulario-cadastro-exercicio">
+            <label for="nome-exercicio">Nome do exercício</label>
+            <input
+              type="text"
+              name="nome-exercicio"
+              id="nome-exercicio"
+              placeholder="Crucifixo com halteres"
+              required
+              maxlength="100"
+            />
+
+            <label for="grupo-muscular">Grupo muscular</label>
+            <select name="grupo-muscular" id="grupo-muscular" required>
+              <option value="" disabled selected>
+                Selecione um grupo muscular
+              </option>
+              <option value="peito">Peito</option>
+              <option value="costas">Costas</option>
+              <option value="ombros">Ombros</option>
+              <option value="pernas">Pernas</option>
+              <option value="biceps">Bíceps</option>
+              <option value="triceps">Tríceps</option>
+              <option value="abdomen">Abdômen</option>
+            </select>
+
+            <label for="observacoes">Observações (opcional)</label>
+            <textarea
+              name="observacoes"
+              id="observacoes"
+              placeholder="Manter o movimento controlado."
+              rows="4"
+              maxlength="500"
+            ></textarea>
+            <div class="formulario-acoes">
+              <button type="submit" class="btn btn-acao btn-salvar-exercicio">
+                Salvar exercício
+              </button>
+
+              <a href="exercises.html" class="btn btn-cancelar">Cancelar</a>
+            </div>
+          </form>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
