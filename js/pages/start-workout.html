@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Iniciar treino | GymLog</title>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="identidade-sistema">
+        <p id="titulo-sistema">GymLog</p>
+        <p id="descricao-sistema">Diário de treinos</p>
+      </div>
+      <p>MENU</p>
+      <nav class="menu-principal">
+        <ul>
+          <li><a href="dashboard.html" class="ativo">Início</a></li>
+          <li>
+            <a href="exercises.html">Exercícios</a>
+          </li>
+          <li><a href="routines.html">Rotinas</a></li>
+          <li><a href="history.html">Histórico</a></li>
+          <li><a href="progress.html">Evolução</a></li>
+        </ul>
+      </nav>
+      <div class="perfil-usuario">
+        <p><strong>Pedro Lima</strong></p>
+        <button type="button" class="btn btn-sair">Sair</button>
+      </div>
+    </aside>
+    <main>
+      <header class="cabecalho">
+        <p class="descricao-sistema-cabecalho">DIÁRIO DE TREINOS</p>
+        <p class="saudacao-usuario">Olá, Pedro</p>
+      </header>
+      <section class="apresentacao-treino">
+        <a href="dashboard.html" class="link-voltar">Painel</a>
+        <p>NOVA SESSÃO</p>
+        <h1>Iniciar treino</h1>
+        <p>Escolha como deseja começar seu registro.</p>
+      </section>
+      <section class="opcoes-treino" aria-label="Opções de treino">
+        <article class="card card-treino-com-rotina">
+          <p class="tipo-treino">COM ROTINA</p>
+          <h2 class="titulo-treino">Treino A · Peito e costas</h2>
+          <p class="descricao-treino">Supino reto e remada baixa</p>
+          <div class="treino-acoes">
+            <a href="workout.html" class="btn btn-acao btn-usar-rotina"
+              >Usar esta rotina</a
+            >
+          </div>
+        </article>
+        <article class="card card-treino-livre">
+          <p class="tipo-treino">SEM ROTINA</p>
+          <h2 class="titulo-treino">Treino livre</h2>
+          <p class="descricao-treino">Adicione exercícios durante a sessão.</p>
+          <div class="treino-acoes">
+            <a href="workout.html" class="btn btn-secundario btn-treino-livre"
+              >Começar treino livre</a
+            >
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
