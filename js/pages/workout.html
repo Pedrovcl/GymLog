@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Treino em andamento | GymLog</title>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="identidade-sistema">
+        <p id="titulo-sistema">GymLog</p>
+        <p id="descricao-sistema">Diário de treinos</p>
+      </div>
+      <p>MENU</p>
+      <nav class="menu-principal">
+        <ul>
+          <li><a href="dashboard.html" class="ativo">Início</a></li>
+          <li>
+            <a href="exercises.html">Exercícios</a>
+          </li>
+          <li><a href="routines.html">Rotinas</a></li>
+          <li><a href="history.html">Histórico</a></li>
+          <li><a href="progress.html">Evolução</a></li>
+        </ul>
+      </nav>
+      <div class="perfil-usuario">
+        <p><strong>Pedro Lima</strong></p>
+        <button type="button" class="btn btn-sair">Sair</button>
+      </div>
+    </aside>
+    <main>
+      <header class="cabecalho">
+        <p class="descricao-sistema-cabecalho">DIÁRIO DE TREINOS</p>
+        <button type="button" class="btn btn-sair-treino">
+          Sair do treino
+        </button>
+      </header>
+      <section class="apresentacao-treino">
+        <p>REGISTRO AO VIVO</p>
+        <h1>Treino em andamento</h1>
+        <p>Treino A · Peito e costas.</p>
+      </section>
+      <section class="registro-treino" aria-label="Registro do treino">
+        <article class="card card-exercicio-atual">
+          <div>
+            <h2 class="nome-exercicio">Supino reto</h2>
+            <p class="posicao-exercicio">01 / 02</p>
+          </div>
+          <p class="progresso-series">
+            0 de 3 séries registradas · Meta: 10 reps
+          </p>
+          <form class="formulario-registro-serie">
+            <div class="campos-serie">
+              <label for="carga">Carga (kg)</label>
+              <input
+                type="number"
+                name="carga"
+                id="carga"
+                min="0"
+                step="0.01"
+                value="40"
+                required
+              />
+
+              <label for="repeticoes">Repetições</label>
+              <input
+                type="number"
+                name="repeticoes"
+                id="repeticoes"
+                min="1"
+                step="1"
+                value="10"
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn-acao btn-registrar-serie">
+              Registrar série 1
+            </button>
+          </form>
+        </article>
+        <article class="card card-proximo-exercicio">
+          <p>A SEGUIR</p>
+          <h2 class="nome-exercicio">Remada baixa</h2>
+          <p class="progresso-series">
+            0 de 3 séries registradas · Meta: 12 reps
+          </p>
+        </article>
+        <section class="card card-observacoes">
+          <h2>Observações (opcional)</h2>
+          <p>Nenhuma observação adicionada.</p>
+          <button
+            type="button"
+            class="btn btn-secundario btn-adicionar-observacao"
+          >
+            Adicionar observação
+          </button>
+        </section>
+      </section>
+
+      <footer class="rodape-treino">
+        <a href="workout-summary.html" class="btn btn-acao btn-finalizar-treino"
+          >Finalizar treino</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
